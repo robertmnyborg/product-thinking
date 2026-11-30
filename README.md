@@ -4,6 +4,16 @@ A Claude Code plugin for people who aren't engineers. It takes someone with an i
 
 AI coding tools don't stop and ask *why*. The person using them usually already has the answers in their head (who it's for, how many, whether the data persists); nothing pulls them out. This skill does, then turns those answers into the inputs an engineer needs, so the technical call gets made *for* the author, with the reason attached.
 
+## More judgment skills (in progress)
+
+Beyond planning a build, the same plugin now carries skills for the decisions product, sales, and marketing people make without an engineer:
+
+- **strategy-check**: checks a strategy, bet, or roadmap against ten rules (is it a strategy at all, what's only-us, who pays, what we stop doing) before anything gets scoped.
+- **metric-diagnosis**: why did this number move? Sizes the move against noise, breaks it into drivers, ranks causes, and confirms one before anyone ships a fix.
+- **trustworthy-insights**: analyzing interviews, surveys, or feedback without the four usual AI mistakes: overgeneralizing from a few quotes, inventing quotes, treating loud complaints as the majority, and reading sentiment as signal.
+
+They fire on their own when you describe the problem ("why did sign-ups drop?", "is this a strategy?", "summarize these interviews").
+
 ## Install
 
 ```
