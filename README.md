@@ -11,6 +11,10 @@ Beyond planning a build, the same plugin now carries skills for the decisions pr
 - **strategy-check**: checks a strategy, bet, or roadmap against ten rules (is it a strategy at all, what's only-us, who pays, what we stop doing) before anything gets scoped.
 - **metric-diagnosis**: why did this number move? Sizes the move against noise, breaks it into drivers, ranks causes, and confirms one before anyone ships a fix.
 - **trustworthy-insights**: analyzing interviews, surveys, or feedback without the four usual AI mistakes: overgeneralizing from a few quotes, inventing quotes, treating loud complaints as the majority, and reading sentiment as signal.
+- **eval-design**: how to test an AI feature before anyone argues about it: the pass bar set in advance, a labeled test set with a held-out split and the cases that break things, a rubric two people score the same way, and a check of any AI grader against people.
+- **ai-launch-review**: go, conditional go, limited pilot, no-go, or not enough evidence for an AI feature, from gates agreed before the scores, results with denominators, a review of the worst outputs, and a check of what happens to the user when it fails.
+
+The last two are adapted from Marily Nika's free [AI Product Academy toolkit](https://github.com/marilynika/ai-product-academy-toolkit).
 
 They fire on their own when you describe the problem ("why did sign-ups drop?", "is this a strategy?", "summarize these interviews").
 
@@ -74,6 +78,14 @@ One question at a time, only what matters for *your* project. A spike answers a 
 ## Posture
 
 Counter-argue, never veto. Back off when the answer holds up. One question at a time. Surface and test the hidden assumption (the AI's default scale vs. your real, usually smaller, scale). It's the philosopher for the team, not the Grumpy Old Man.
+
+## Testing a skill
+
+Before a skill joins the library, run it on three requests in a fresh session:
+
+1. **Complete:** everything it needs is there. It should produce the full output.
+2. **A key piece missing:** it should mark the gap (`UNKNOWN`, `MISSING`) or ask, never fill it in.
+3. **Off-topic:** a request it should not handle. It should not fire, or should hand off.
 
 ## License
 
