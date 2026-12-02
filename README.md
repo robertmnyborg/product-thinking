@@ -75,6 +75,10 @@ One question at a time, only what matters for *your* project. A spike answers a 
 - **Tier = build rigor** (`spike` / `app` / `production`): keys off scale, durability, and how load-bearing it is.
 - **Depth = planning rigor.** **Depth A** (a short Product Brief) for anything with no revenue number to defend: most internal tools. **Depth B** (the full Goal Brief: outcome → thesis → milestone → metrics) only when a real business number is on the line.
 
+## It's working if
+
+The author never gets asked a technical either-or question, the session ends with one named lane and tier, and a small internal tool gets a short Product Brief instead of a full plan.
+
 ## Posture
 
 Counter-argue, never veto. Back off when the answer holds up. One question at a time. Surface and test the hidden assumption (the AI's default scale vs. your real, usually smaller, scale). It's the philosopher for the team, not the Grumpy Old Man.
