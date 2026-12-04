@@ -6,17 +6,14 @@ AI coding tools don't stop and ask *why*. The person using them usually already 
 
 ## More judgment skills (in progress)
 
-Beyond planning a build, the same plugin now carries skills for the decisions product, sales, and marketing people make without an engineer:
+Beyond planning a build, the same plugin carries skills for the decisions product, sales, and marketing people make without an engineer:
 
-- **strategy-check**: checks a strategy, bet, or roadmap against ten rules (is it a strategy at all, what's only-us, who pays, what we stop doing) before anything gets scoped.
-- **metric-diagnosis**: why did this number move? Sizes the move against noise, breaks it into drivers, ranks causes, and confirms one before anyone ships a fix.
-- **trustworthy-insights**: analyzing interviews, surveys, or feedback without the four usual AI mistakes: overgeneralizing from a few quotes, inventing quotes, treating loud complaints as the majority, and reading sentiment as signal.
 - **eval-design**: how to test an AI feature before anyone argues about it: the pass bar set in advance, a labeled test set with a held-out split and the cases that break things, a rubric two people score the same way, and a check of any AI grader against people.
 - **ai-launch-review**: go, conditional go, limited pilot, no-go, or not enough evidence for an AI feature, from gates agreed before the scores, results with denominators, a review of the worst outputs, and a check of what happens to the user when it fails.
 
-The last two are adapted from Marily Nika's free [AI Product Academy toolkit](https://github.com/marilynika/ai-product-academy-toolkit).
+Both are adapted from Marily Nika's free [AI Product Academy toolkit](https://github.com/marilynika/ai-product-academy-toolkit).
 
-They fire on their own when you describe the problem ("why did sign-ups drop?", "is this a strategy?", "summarize these interviews").
+Strategy checks, metric diagnosis, and customer research analysis live in [analyst-rigor-skills](https://github.com/robertmnyborg/analyst-rigor-skills). To get them with this plugin in one install, use `/plugin install all-skills@claude-harness`.
 
 ## Install
 
