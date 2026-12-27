@@ -1,6 +1,6 @@
 ---
 name: eval-design
-description: Design an evaluation for an AI feature or prompt: the pass bar, a labeled test set with slices and held-out cases, a scoring rubric, and a plan to check any AI grader against people. Use when the user asks "how do I test this AI feature", "build an eval", "write test cases for this prompt", "is the AI judge reliable", "what quality bar should we set", "minimum viable quality", or wants to compare two models or prompts. Not for the launch decision itself; that is ai-launch-review.
+description: 'Design an evaluation for an AI feature or prompt: the pass bar, a labeled test set with slices and held-out cases, a scoring rubric, and a plan to check any AI grader against people. Use when the user asks "how do I test this AI feature", "build an eval", "write test cases for this prompt", "is the AI judge reliable", "what quality bar should we set", "minimum viable quality", or wants to compare two models or prompts. Not for the launch decision itself; that is ai-launch-review.'
 ---
 
 # eval-design
